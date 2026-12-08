@@ -35,6 +35,8 @@ down in a way you can hand to a reviewer, an auditor, or a partner.
 ## What you can bring
 
 Any system or specification that produces evidence about an action or a result.
+
+For questions outside the execution-specific Core-02 scope, a maintainer may consider a separate manual evidence appraisal or composition study. This is not an automated route or a promise of acceptance. Do not submit confidential material in a public issue.
 Whether it can be run automatically depends on the route — see below.
 
 You do not need to know any WEXP terminology to ask. The vocabulary can wait
